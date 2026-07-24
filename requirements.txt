@@ -1,0 +1,7 @@
+langchain 
+langchain-community 
+langchain-openai
+langchain-anthropic
+langchain-google-genai
+python-dotenv
+langchain-google-vertexai

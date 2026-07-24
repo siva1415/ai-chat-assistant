@@ -1,0 +1,93 @@
+/* ---- Base UI ---- */
+body {
+    background-color: #0D1117;
+    color: #E6EDF3;
+}
+
+.main {
+    background-color: #0D1117 !important;
+}
+
+/* ---- Header ---- */
+h1 {
+    color: #4EA8DE !important;
+    text-shadow: 0 0 10px rgba(78,168,222,0.6);
+}
+p {
+    color: #A5B5CC;
+}
+
+/* ---- Chat Area ---- */
+.chat-container {
+    max-height: 520px;
+    overflow-y: auto;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    padding-right: 8px;
+}
+
+/* ---- Message Layout ---- */
+.msg-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 8px 0;
+}
+
+/* ---- Avatars ---- */
+.avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+
+/* ---- Speech Bubbles ---- */
+.user-msg {
+    background-color: #1F6FEB;
+    color: white;
+    padding: 12px;
+    border-radius: 16px 16px 4px 16px;
+    max-width: 70%;
+    font-size: 14px;
+    box-shadow: 0 0 10px rgba(31,111,235,0.4);
+}
+
+.bot-msg {
+    background-color: #161B22;
+    color: #E6EDF3;
+    padding: 12px;
+    border-radius: 16px 16px 16px 4px;
+    max-width: 70%;
+    font-size: 14px;
+    border: 1px solid #30363D;
+    box-shadow: 0 0 10px rgba(230,237,243,0.2);
+}
+
+/* ---- Typing Animation ---- */
+.typing {
+    color: #A5D6FF;
+    font-style: italic;
+    animation: blink 1s infinite;
+}
+@keyframes blink {
+    50% { opacity: 0.4; }
+}
+
+/* ---- Inputs & Buttons ---- */
+input {
+    background-color: #21262D !important;
+    color: #E6EDF3 !important;
+    border-radius: 10px !important;
+}
+.stButton>button {
+    background-color: #238636 !important;
+    color: white !important;
+    border-radius: 10px;
+}
+.stButton>button:hover {
+    background-color: #2EA043 !important;
+}
+
+hr {
+    border: 1px solid #30363D;
+}
